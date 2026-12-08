@@ -1,0 +1,23 @@
+{
+  "name": "repo-to-demo",
+  "version": "0.4.0",
+  "type": "module",
+  "description": "Your repo in, tutorial videos out.",
+  "license": "MIT",
+  "author": "WideCast",
+  "homepage": "https://github.com/widecastai/repo-to-demo#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/widecastai/repo-to-demo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/widecastai/repo-to-demo/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright": "1.65.1",
+    "three": "^0.187.0"
+  }
+}
