@@ -29,6 +29,15 @@ repo-to-demo never touches a live app:
 ## How it works
 
 1. **You write topics** in plain words, one per line.
+   For example, `topics.md` for an invoicing app:
+
+   ```
+   Sign up and send your first invoice
+   Create, send and follow up on invoices every day | length: 45s each
+   Connect Slack and Stripe, and choose your notifications
+   ```
+
+   One topic per line; options such as `length` go after a `|`. More options are in [examples/topics.md](examples/topics.md).
 2. **It maps only the code those topics touch:** routes, screens, states, API calls, long-running jobs, third-party hand-offs.
 3. **It builds each screen** using the most faithful option available: real frontend with mocked data, rendered templates, an HTML rebuild with source references, or a labeled mockup for third-party apps.
 4. **It storyboards, narrates and renders:** synthetic cursor, click ripples, typing, zoom to the action, captions, MP4 plus a written guide.
